@@ -4,6 +4,8 @@ The systems we install for small businesses, as free skills for your AI agent. W
 
 We cover AI for small business on the [Human + AI channel](https://www.youtube.com/@human_plusai) and build it into businesses at [humanai.news](https://humanai.news). These are the same playbooks we use on client work, written so you can run them yourself.
 
+**Who this is for:** owner-led small businesses and trades (plumbers, electricians, builders, cleaners, clinics, shops, small agencies) where the owner still answers the inbox, writes the posts and takes the sales calls, plus the freelancers who build for them.
+
 Every skill drafts by default. Nothing gets sent, published or posted without your yes.
 
 ## Install
@@ -43,7 +45,7 @@ Then start with `/discovery-prep` and the name of a business (yours or a client'
 - **We say when to stay put.** If your current tool is fine, the skill says so.
 - **Your accounts, your bills.** Skills set things up in accounts you own.
 
-House rules for contributors are in [`_system/CONVENTIONS.md`](_system/CONVENTIONS.md).
+House rules for contributors are in [`_system/CONVENTIONS.md`](_system/CONVENTIONS.md). Release notes are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Want it built for you?
 
