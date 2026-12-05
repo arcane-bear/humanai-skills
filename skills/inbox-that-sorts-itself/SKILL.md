@@ -1,6 +1,6 @@
 ---
 name: inbox-that-sorts-itself
-description: Sets up or runs an AI triage for a small business's shared inbox in Gmail or Outlook: labels every email, scores new leads, and drafts replies and quotes from the real price list for a human to approve, with guardrails against prompt injection. Use to triage an inbox now, to set up always-on triage for a client, or to work out what the inbox is costing them.
+description: "Sets up or runs an AI triage for a small business's shared inbox in Gmail or Outlook: labels every email, scores new leads, and drafts replies and quotes from the real price list for a human to approve, with guardrails against prompt injection. Use to triage an inbox now, to set up always-on triage for a client, or to work out what the inbox is costing them."
 when_to_use: sort my inbox, triage emails, label my emails, score these leads, draft replies to leads, quote from price list, shared inbox automation, gmail ai triage, outlook ai triage, inbox agent, lead qualification
 argument-hint: "[\"triage now\" | 'set up' + Gmail/Outlook | 'cost' | 'review' + log]"
 metadata:

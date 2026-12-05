@@ -1,6 +1,6 @@
 ---
 name: warm-outreach
-description: Writes short outreach and follow-ups that get replies: a first message about one specific thing you noticed, follow-ups that recover a lead who went quiet, and replies that move a warm conversation to a booked call. Built on calibrated-question negotiation (label, mirror, no-oriented ask). Use for cold or warm first touches, DMs, follow-ups, recovering a lead, or any message where the goal is a booked call.
+description: "Writes short outreach and follow-ups that get replies: a first message about one specific thing you noticed, follow-ups that recover a lead who went quiet, and replies that move a warm conversation to a booked call. Built on calibrated-question negotiation (label, mirror, no-oriented ask). Use for cold or warm first touches, DMs, follow-ups, recovering a lead, or any message where the goal is a booked call."
 when_to_use: write an outreach email, pitch this business, follow up with a lead, lead went quiet, recover this lead, reply to this DM, get them on a call, cold email, cold dm, bump this thread, they ghosted me, what should I say back
 argument-hint: "[the thread or prospect | 'first touch' + business | 'follow up' + thread]"
 metadata:

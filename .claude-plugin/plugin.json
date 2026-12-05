@@ -18,5 +18,5 @@
     "outreach",
     "brand voice"
   ],
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
