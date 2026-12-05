@@ -1,5 +1,7 @@
 # Human + AI Skills
 
+[![skills.sh](https://skills.sh/b/humanai-news/humanai-skills)](https://skills.sh/humanai-news/humanai-skills)
+
 The systems we install for small businesses, as free skills for your AI agent. Works with Claude Code, Codex, Cursor and other agents that read skills.
 
 We cover AI for small business on the [Human + AI channel](https://www.youtube.com/@human_plusai) and build it into businesses at [humanai.news](https://humanai.news). These are the same playbooks we use on client work, written so you can run them yourself.
