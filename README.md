@@ -40,6 +40,20 @@ Then start with `/discovery-prep` and the name of a business (yours or a client'
 | `warm-outreach` | Short messages that get replies, follow-ups that recover a quiet lead, and the move to a booked call | |
 | `ai-search-check` | Whether ChatGPT, Perplexity and Google's AI name your business, and what to fix if they don't | |
 
+## Data and outside services
+
+The skills run inside your own agent and use your own accounts. Human + AI receives and keeps none of your data.
+
+Some skills read or write through services you connect yourself, and only when you approve each step:
+
+- `inbox-that-sorts-itself`: reads and labels email in your Gmail or Outlook, and drafts replies there.
+- `voice-note-to-newsletter`: creates a newsletter draft in your Resend account and sends it only when you approve.
+- `website-that-updates-itself`: creates draft posts on your site (for example WordPress or Webflow).
+- `ai-video-pipeline`: works with files you upload to YouTube or a video tool you use (for example HeyGen).
+- `ai-search-check`: asks public AI answer engines (for example ChatGPT and Perplexity) the questions your customers ask.
+
+Personal data (names, emails) is read only to do the task you asked for. Anything a skill saves, such as a brand-voice profile, lead labels or drafts, stays in your own files and accounts.
+
 ## How we work
 
 - **Drafts, not sends.** You approve everything that leaves your business.
