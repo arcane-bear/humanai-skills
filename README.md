@@ -13,13 +13,13 @@ Every skill drafts by default. Nothing gets sent, published or posted without yo
 Any agent:
 
 ```bash
-npx skills add arcane-bear/humanai-skills
+npx skills add humanai-news/humanai-skills
 ```
 
 Claude Code plugin:
 
 ```
-/plugin marketplace add arcane-bear/humanai-skills
+/plugin marketplace add humanai-news/humanai-skills
 /plugin install humanai@humanai-skills
 ```
 
