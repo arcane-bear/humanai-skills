@@ -1,5 +1,6 @@
 {
   "name": "humanai",
+  "displayName": "Human + AI Skills",
   "version": "0.1.0",
   "description": "Human + AI skills for small businesses: discovery prep, brand voice, voice-note newsletters, a website that updates itself, an AI video pipeline, an inbox that sorts itself, warm outreach and an AI search check. Drafts by default, nothing sent without your yes. MIT licensed.",
   "author": {
@@ -7,6 +8,11 @@
     "url": "https://humanai.news"
   },
   "homepage": "https://humanai.news/skills",
+  "repository": "https://github.com/humanai-news/humanai-skills",
+  "documentationUrl": "https://humanai.news/skills",
+  "supportUrl": "https://github.com/humanai-news/humanai-skills/issues",
+  "privacyPolicyUrl": "https://humanai.news/privacy",
+  "license": "MIT",
   "keywords": [
     "small business",
     "ai automation",
